@@ -1,0 +1,5 @@
+crop,scenario_name,yield_value,yield_unit
+Maize (corn),Scenario 1,12.0,t_ha
+Maize (corn),Scenario 2,10.5,t_ha
+Sorghum,Scenario 1,7.8,t_ha
+Wheat,Scenario 1,6.0,t_ha
